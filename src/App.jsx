@@ -96,7 +96,7 @@ export default function App() {
             <div className="hero-index"><strong>01</strong><span /> <small>CURATED COLLECTION</small></div>
           </div>
           <div className="hero-visual">
-            <div className="hero-image-frame"><img src="/images/hero.webp" loading="eager" fetchPriority="high" decoding="async" alt="چیدمان مینیمال اکسسوری‌ها روی پس‌زمینه تیره" /></div>
+            <div className="hero-image-frame"><img src={`${import.meta.env.BASE_URL}images/hero.webp`} loading="eager" fetchPriority="high" decoding="async" alt="چیدمان مینیمال اکسسوری‌ها روی پس‌زمینه تیره" /></div>
             <div className="hero-image-overlay" />
             <div className="hero-vertical-label">LESS, BUT BETTER — VELOURA</div>
             <div className="hero-stamp"><span>V</span><small>EST.<br/>2026</small></div>
